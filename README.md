@@ -21,6 +21,28 @@
 
 3. Crie um programa que cadastre informações de várias pessoas (nome, idade e cpf) e depois coloque em um dicionário. Depois remova todas as pessoas  menores de 18 anos do dicionário e coloque em outro dicionário.
 
+## Exercícios Funções
+
+1. Crie um programa que apresente o seguinte menu:
+
+    Cálculo das áreas de figuras geométricas:
+
+    1. Círculo
+
+    2. Triângulo
+
+    3. Retângulo
+
+    Qual figura deseja calcular a área? ____
+
+    De acordo com a opção informada, o programa deve chamar a função calcula_area_circulo(), calcula_area_triagulo() ou calcula_area_retangulo(). Cada uma delas deve solicitar ao usuário os parâmetros necessários para cálculo da área. As funções devem retornar o valor calculado.
+
+2. Crie uma função que aceite uma quantidade variável de números (*args) e retorne o maior deles.
+
+3. Faça uma função soma_imposto(taxa, custo) que receba uma porcentagem de imposto e o valor de um item, retornando o preço final com o imposto aplicado.
+
+4. Escreva uma função que receba uma lista de inteiros e retorne uma nova lista apenas com os números pares.
+
 ### Enviar o commit dos exercicios acima até dia 09/12
 
 #### Enviar o código da atividade para seu repositório no github
