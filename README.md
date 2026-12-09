@@ -21,6 +21,8 @@
 
 3. Crie um programa que cadastre informações de várias pessoas (nome, idade e cpf) e depois coloque em um dicionário. Depois remova todas as pessoas  menores de 18 anos do dicionário e coloque em outro dicionário.
 
+### Enviar o commit dos exercicios acima até dia 09/12
+
 ## Exercícios Funções
 
 1. Crie um programa que apresente o seguinte menu:
@@ -43,7 +45,7 @@
 
 4. Escreva uma função que receba uma lista de inteiros e retorne uma nova lista apenas com os números pares.
 
-### Enviar o commit dos exercicios acima até dia 09/12
+### Enviar o commit dos exercicios acima até dia 11/12
 
 #### Enviar o código da atividade para seu repositório no github
 
